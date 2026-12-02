@@ -119,5 +119,36 @@ class PaginasController {
             'alertas' => $alertas
         ]);
     }
+
+    public static function cuestionario(Router $router) {
+        $router->render('brandomatic/cuestionario');
+    }
+
+    public static function diagnostico(Router $router) {
+        
+        $total = 0;
+        $cantPreguntas = 0;
+        $puntaje = 0;
+
+        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+            
+            $respuestas = $_POST;
+
+            foreach( $respuestas as $key => $value ) {
+                $valor = filter_var($value, FILTER_VALIDATE_FLOAT);
+                if(!is_nan($valor)) {
+                    $total += $valor;
+                    $cantPreguntas++;
+                }
+            }
+            $cantPreguntas = filter_var($cantPreguntas, FILTER_VALIDATE_FLOAT);
+            $puntaje = $cantPreguntas > 0 ? $total : 0;
+            $puntaje = round($puntaje, 2);
+        }
+
+        $router->render('brandomatic/diagnostico', [
+            'puntaje' => $puntaje
+        ]);
+    }
     
 }

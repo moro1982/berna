@@ -1,7 +1,7 @@
 <main class="bg-black">
         <!-- ENCABEZADO -->
         <div class="bg-black py-4">
-            <h1 class="container text-center text-light"> Brand 'O Matic </h1>
+            <h1 class="container text-center text-light text-uppercase fw-bold"> Brand 'O Matic </h1>
             <p class="container text-center px-5 py-3 text-light"> Completa la siguiente encuesta para obtener un diagnóstico sobre tu marca de forma inmediata. </p>
         </div>
 
@@ -11,10 +11,14 @@
                 <!-- <legend class="mb-5">  -->
                     <!-- Responda las siguientes preguntas para obtener un diagnóstico al instante -->
                 <!-- </legend> -->
+                <hr class="text-light">
                 <!-- PREGUNTAS -->
-                <ol class="list-group list-group-numbered">
+                <ul class="list-group">
                     <!-- PREGUNTA 1 -->
-                    <li class="pregunta list-group-item bg-black text-light mt-5">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿La identidad de marca está presente y aplicada en todos los productos y espacios de la empresa?
                         </div>
@@ -26,8 +30,12 @@
                             <input id="no01" type="radio" name="preg01" value="0" required>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 2 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿Qué porcentaje de la audiencia general reconoce la marca sin ayuda?
                         </div>
@@ -38,8 +46,12 @@
                             <output> 0 </output>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 3 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿Actualmente hay campañas activas financiadas para aumentar el reconocimiento de marca?
                         </div>
@@ -51,8 +63,12 @@
                             <input id="no03" type="radio" name="preg03" value="0" required>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 4 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿Cómo es percibida la calidad de los productos o servicios de la marca?
                         </div>
@@ -68,8 +84,12 @@
                             <input id="muyBuena04" type="radio" name="preg04" value="10" required>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 5 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿La marca ofrece algún producto o servicio de categoría Premium?
                         </div>
@@ -81,8 +101,12 @@
                             <input id="no05" type="radio" name="preg05" value="0" required>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 6 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿Existe una Propuesta de Valor Única (PVU) que diferencie claramente a la marca de su competencia?
                         </div>
@@ -99,8 +123,12 @@
                             </p>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 7 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿El público siente un vínculo emocional con la marca y la recomienda de forma espontánea (boca en boca)?
                         </div>
@@ -112,8 +140,12 @@
                             <input id="no07" type="radio" name="preg07" value="0" required>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 8 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿El mensaje de marca es claro y coherente en todos los canales de comunicación?
                         </div>
@@ -125,8 +157,12 @@
                             <input id="no08" type="radio" name="preg08" value="0" required>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 9 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿Los consumidores consideran que el precio es justo en relación con los beneficios que perciben?
                         </div>
@@ -138,8 +174,12 @@
                             <input id="no09" type="radio" name="preg09" value="0" required>
                         </div>
                     </li>
+                    <hr class="text-light">
                     <!-- PREGUNTA 10 -->
-                    <li class="pregunta list-group-item bg-black text-light">
+                    <li class="pregunta list-group-item bg-black text-light mb-5">
+                        <div class="square-marker d-flex align-items-center">
+                            <img class="image-fluid" width="50px" src="build/img/Berna_Logo-tiza-Mesa_de_trabajo_1-copia.png">
+                        </div>
                         <div>
                             ¿La comunicación de marca posiciona al cliente como protagonista y a la marca como la guía que lo ayuda a lograr sus objetivos?
                         </div>
@@ -153,8 +193,9 @@
                             <input id="no10" type="radio" name="preg10" value="0" required>
                         </div>
                     </li>
-                </ol>
-                <input type="submit" value="Enviar Respuestas" class="boton-verde mt-5 mb-3">
+                    <hr class="text-light">
+                </ul>
+                <input type="submit" value="Enviar Respuestas" class="boton-transparente contorno mt-5 mb-3">
             </form>
         </div>
 </main>
